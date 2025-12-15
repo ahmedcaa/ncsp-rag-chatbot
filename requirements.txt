@@ -1,0 +1,9 @@
+streamlit
+groq
+langchain-community
+langchain-text-splitters
+langchain-core
+langchain-chroma
+sentence-transformers  # <--- CRITICAL NEW/UPDATED DEPENDENCY
+python-dotenv
+pypdf

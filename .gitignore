@@ -1,0 +1,10 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.log
+
+# Environment/Secrets
+.env
+
+# Vector Database (Large files that should be rebuilt on cloud)
+ncsp_vector_db/
